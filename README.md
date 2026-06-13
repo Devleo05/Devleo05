@@ -421,7 +421,7 @@ current_focus:
 [![Gmail](https://img.shields.io/badge/devbaliga75@gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/linkedin.com/in/dev--baliga-B45309?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
 [![GitHub](https://img.shields.io/badge/github.com/Devleo05-92400E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
-[![Portfolio](https://img.shields.io/badge/devbaliga.vercel.app-78350F?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
+<!-- [![Portfolio](https://img.shields.io/badge/devbaliga.vercel.app-78350F?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)-->
 
 </div>
 
