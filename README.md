@@ -1,45 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dev%20Baliga&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%7C%20Frontend%20Developer%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,22&height=180&section=header&text=Dev%20Baliga&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%7C%20Frontend%20Developer%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=16" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=55&lines=Building+AI-Driven+Platforms+%F0%9F%9A%80;Full+Stack+Engineer+%7C+React+%26+Next.js;Crafting+Scalable+User+Interfaces;Open+Source+Contributor+%7C+SIH+2024)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=D97706&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=55&lines=Building+AI-Driven+Platforms+%F0%9F%9A%80;Full+Stack+Engineer+%7C+React+%26+Next.js;Crafting+Scalable+User+Interfaces;Open+Source+Contributor+%7C+SIH+2024)](https://git.io/typing-svg)
 
 </div>
 
 <div align="center">
 
-![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white)
-
+![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-D97706?style=for-the-badge&logo=graduation-cap&logoColor=white)
 
 </div>
 
 <div align="center">
 
-![Location](https://img.shields.io/badge/📍%20Mumbai%2C%20India-7C3AED?style=flat-square&logoColor=white)
+![Location](https://img.shields.io/badge/📍%20Mumbai%2C%20India-D97706?style=flat-square&logoColor=white)
 
 </div>
 
 <br/>
 
 <div align="center">
-<!-- 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
+
+<!--
+[![Portfolio](https://img.shields.io/badge/Portfolio-D97706?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
 -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
-[![Email](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-B45309?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
+[![Email](https://img.shields.io/badge/Email-92400E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-78350F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
 
 </div>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Devleo05&color=7C3AED&style=flat-square&label=Profile+Views)
-![GitHub Followers](https://img.shields.io/github/followers/Devleo05?color=6D28D9&style=flat-square&logo=github&label=Followers)
-![GitHub Stars](https://img.shields.io/github/stars/Devleo05?color=5B21B6&style=flat-square&logo=github&label=Stars)
+![Profile Views](https://komarev.com/ghpvc/?username=Devleo05&color=D97706&style=flat-square&label=Profile+Views)
+![GitHub Followers](https://img.shields.io/github/followers/Devleo05?color=B45309&style=flat-square&logo=github&label=Followers)
+![GitHub Stars](https://img.shields.io/github/stars/Devleo05?color=92400E&style=flat-square&logo=github&label=Stars)
 
 </div>
 
@@ -47,7 +47,7 @@
 
 ## ◈ About
 
-<img align="right" width="340" src="https://github-readme-stats.vercel.app/api?username=Devleo05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=6D28D9&text_color=C4B5FD&ring_color=7C3AED" />
+<img align="right" width="340" src="https://github-readme-stats.vercel.app/api?username=Devleo05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=D97706&icon_color=B45309&text_color=FCD34D&ring_color=D97706" />
 
 Aspiring software engineer with a sharp focus on building production-grade, AI-driven platforms and responsive web applications. I operate at the intersection of frontend engineering and applied AI — developing intelligent interfaces with React, Next.js, TypeScript, and modern API design patterns.
 
@@ -108,6 +108,7 @@ I thrive in agile, cross-functional environments where rigorous code reviews, cl
 
 ## ◈ Featured Projects
 
+<!--
 <details>
 <summary><b>⬡ H4ck4demy — Cybersecurity Learning Platform</b></summary>
 <br/>
@@ -121,12 +122,13 @@ A full-stack cybersecurity education platform designed to make threat awareness 
 | **Performance** | Optimized quiz engine with sub-100ms response rendering |
 | **Security** | Role-based access, input sanitization, secure API endpoints |
 | **Impact** | Bridges the cybersecurity awareness gap for non-technical learners |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-D97706?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
 
 H4ck4demy was engineered as a production-ready EdTech platform, featuring a modular content architecture that allows scalable curriculum expansion. The scam-awareness modules leverage curated real-world threat datasets to deliver contextual learning that goes beyond theoretical knowledge.
 
 <br/>
 </details>
+-->
 
 <details>
 <summary><b>⬡ Telemedicine — Multilingual AI Health Platform</b></summary>
@@ -141,7 +143,7 @@ An end-to-end telemedicine platform supporting multilingual patient interactions
 | **Performance** | Asynchronous EMR queries with paginated record views |
 | **Security** | Patient data encryption, HIPAA-aligned data handling practices |
 | **Impact** | Democratizes healthcare access for underserved multilingual populations |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-D97706?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
 
 This platform addresses the intersection of healthcare equity and AI-driven automation. The symptom checker pipeline integrates NLP-based medical APIs with a structured decision tree, allowing patients to receive preliminary health insights in their native language while maintaining a persistent EMR trail for consulting physicians.
 
@@ -161,7 +163,7 @@ An intelligent museum guide chatbot developed as a prototype for Smart India Hac
 | **Performance** | Context-aware retrieval with latency-optimized chat responses |
 | **Security** | Sandboxed LLM interactions, rate-limited public API endpoints |
 | **Impact** | Transforms passive museum visits into interactive learning experiences |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-D97706?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
 
 Museumaire was designed for SIH 2024 as a scalable cultural heritage technology solution. The retrieval-augmented generation architecture enables the chatbot to deliver precise, verifiable artifact information while the frontend delivers a seamless, accessible visitor experience across devices.
 
@@ -181,7 +183,7 @@ A high-performance personal portfolio website built with Next.js and animated th
 | **Performance** | Lighthouse score 95+ across all categories |
 | **Security** | HTTPS enforced, no third-party trackers, CSP headers enabled |
 | **Impact** | Professional digital presence for recruiter and client discovery |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-D97706?style=flat-square&logo=github&logoColor=white)](https://github.com/Devleo05) |
 
 Every animation is purposefully orchestrated: page-load sequences, scroll-triggered section reveals, and micro-interactions on project cards deliver an experience that communicates engineering craft before a single line of résumé copy is read.
 
@@ -189,7 +191,8 @@ Every animation is purposefully orchestrated: page-load sequences, scroll-trigge
 </details>
 
 ---
-<!-- 
+
+<!--
 ## ◈ Experience
 
 <table>
@@ -206,10 +209,10 @@ Built and shipped responsive UI components for the Ashna AI platform, integratin
 - Collaborated in agile ceremonies including standups, sprint planning, and retrospectives
 - Contributed to peer code reviews, applying TypeScript best practices
 
-![React](https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-6D28D9?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-5B21B6?style=flat-square&logo=next.js&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-4C1D95?style=flat-square&logoColor=white)
+![React](https://img.shields.io/badge/React-D97706?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-B45309?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-92400E?style=flat-square&logo=next.js&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-78350F?style=flat-square&logoColor=white)
 
 </td>
 </tr>
@@ -227,10 +230,10 @@ Contributed to Saarthi — a multilingual platform integrating chatbot interface
 - Developed internal workflow automation tools, improving operational efficiency
 - Participated in full SDLC from requirements gathering through QA and deployment
 
-![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=flat-square&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-5B21B6?style=flat-square&logo=mongodb&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP%20Integration-4C1D95?style=flat-square&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D97706?style=flat-square&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-B45309?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-92400E?style=flat-square&logo=mongodb&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP%20Integration-78350F?style=flat-square&logoColor=white)
 
 </td>
 </tr>
@@ -247,8 +250,8 @@ Led all financial operations for the technical society's annual events, managing
 - Maintained accurate transaction records and produced financial summaries for committee review
 - Coordinated cross-functional team operations between technical and non-technical stakeholders
 
-![Finance Management](https://img.shields.io/badge/Finance%20Management-7C3AED?style=flat-square&logoColor=white)
-![Leadership](https://img.shields.io/badge/Leadership-6D28D9?style=flat-square&logoColor=white)
+![Finance Management](https://img.shields.io/badge/Finance%20Management-D97706?style=flat-square&logoColor=white)
+![Leadership](https://img.shields.io/badge/Leadership-B45309?style=flat-square&logoColor=white)
 
 </td>
 </tr>
@@ -265,15 +268,15 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 - Authored comprehensive event reports and contributed innovation proposals for engagement design
 - Coordinated technical and operational workflows across the event lifecycle
 
-![Event Technology](https://img.shields.io/badge/Event%20Technology-7C3AED?style=flat-square&logoColor=white)
-![Technical Writing](https://img.shields.io/badge/Technical%20Writing-6D28D9?style=flat-square&logoColor=white)
+![Event Technology](https://img.shields.io/badge/Event%20Technology-D97706?style=flat-square&logoColor=white)
+![Technical Writing](https://img.shields.io/badge/Technical%20Writing-B45309?style=flat-square&logoColor=white)
 
 </td>
 </tr>
 </table>
 
 ---
-<!-- 
+
 ## ◈ Achievements
 
 <div align="center">
@@ -288,8 +291,6 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 
 </div>
 
-
-
 ---
 
 ## ◈ Certifications
@@ -298,19 +299,19 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 
 **Scholar Rank**
 
-![Scholar Rank](https://img.shields.io/badge/Scholar%20Rank-Letter%20of%20Completion-7C3AED?style=for-the-badge&logo=checkmarx&logoColor=white)
+![Scholar Rank](https://img.shields.io/badge/Scholar%20Rank-Letter%20of%20Completion-D97706?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 **ISTE KJSSE**
 
-![ISTE](https://img.shields.io/badge/ISTE%20KJSSE-Certificate%20of%20Appreciation-6D28D9?style=for-the-badge&logo=academia&logoColor=white)
+![ISTE](https://img.shields.io/badge/ISTE%20KJSSE-Certificate%20of%20Appreciation-B45309?style=for-the-badge&logo=academia&logoColor=white)
 
 **VRNEX**
 
-![VRNEX](https://img.shields.io/badge/VRNEX-Letter%20of%20Completion-5B21B6?style=for-the-badge&logo=v&logoColor=white)
+![VRNEX](https://img.shields.io/badge/VRNEX-Letter%20of%20Completion-92400E?style=for-the-badge&logo=v&logoColor=white)
 
 **ConnectFor**
 
-![ConnectFor](https://img.shields.io/badge/ConnectFor-Special%20Needs%20Education%20Volunteer-4C1D95?style=for-the-badge&logo=heart&logoColor=white)
+![ConnectFor](https://img.shields.io/badge/ConnectFor-Special%20Needs%20Education%20Volunteer-78350F?style=for-the-badge&logo=heart&logoColor=white)
 
 </div>
 
@@ -320,10 +321,10 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-6D28D9?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-5B21B6?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-4C1D95?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-D97706?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-B45309?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-92400E?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-78350F?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com)
 
 </div>
 
@@ -334,39 +335,42 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Devleo05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=6D28D9&text_color=C4B5FD&ring_color=7C3AED&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devleo05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C4B5FD&langs_count=8"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Devleo05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=D97706&icon_color=B45309&text_color=FCD34D&ring_color=D97706&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devleo05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=D97706&text_color=FCD34D&langs_count=8"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Devleo05&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=6D28D9&fire=7C3AED&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=A78BFA&sideNums=A78BFA&dates=6D28D9" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Devleo05&theme=tokyonight&hide_border=true&background=0D1117&stroke=D97706&ring=B45309&fire=D97706&currStreakLabel=FCD34D&sideLabels=FCD34D&currStreakNum=FDE68A&sideNums=FDE68A&dates=B45309" />
 
 </div>
 
 ---
-<!-- 
+
+<!--
 ## ◈ GitHub Trophies
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Devleo05&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7&title_color=7C3AED)](https://github.com/ryo-ma/github-profile-trophy)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Devleo05&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 -->
+
 ---
 
 ## ◈ Contribution Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Devleo05&bg_color=0D1117&color=7C3AED&line=6D28D9&point=A78BFA&area=true&area_color=7C3AED&hide_border=true&custom_title=Dev%20Baliga%20%E2%80%94%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Devleo05&bg_color=0D1117&color=D97706&line=B45309&point=FCD34D&area=true&area_color=D97706&hide_border=true&custom_title=Dev%20Baliga%20%E2%80%94%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
 ---
-<!-- 
+
+<!--
 ## ◈ Contribution Snake
 
 <div align="center">
@@ -379,6 +383,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 
 </div>
 -->
+
 ---
 
 ## ◈ Current Focus
@@ -413,10 +418,10 @@ current_focus:
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/devbaliga75@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin.com/in/dev--baliga-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
-[![GitHub](https://img.shields.io/badge/github.com/Devleo05-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
-[![Portfolio](https://img.shields.io/badge/devbaliga.vercel.app-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
+[![Gmail](https://img.shields.io/badge/devbaliga75@gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin.com/in/dev--baliga-B45309?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
+[![GitHub](https://img.shields.io/badge/github.com/Devleo05-92400E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
+[![Portfolio](https://img.shields.io/badge/devbaliga.vercel.app-78350F?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
 
 </div>
 
@@ -430,6 +435,6 @@ current_focus:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,22&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
