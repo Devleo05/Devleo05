@@ -346,7 +346,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 </div>
 
 ---
-
+<!-- 
 ## ◈ GitHub Trophies
 
 <div align="center">
@@ -354,7 +354,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 [![Trophies](https://github-profile-trophy.vercel.app/?username=Devleo05&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7&title_color=7C3AED)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
-
+-->
 ---
 
 ## ◈ Contribution Activity
@@ -366,7 +366,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 </div>
 
 ---
-
+<!-- 
 ## ◈ Contribution Snake
 
 <div align="center">
@@ -378,7 +378,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 </picture>
 
 </div>
-
+-->
 ---
 
 ## ◈ Current Focus
