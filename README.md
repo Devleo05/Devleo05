@@ -13,8 +13,7 @@
 <div align="center">
 
 ![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white)
-![CGPA](https://img.shields.io/badge/CGPA-8.052-6D28D9?style=for-the-badge&logo=academia&logoColor=white)
-![KJ Somaiya](https://img.shields.io/badge/KJ%20Somaiya%20School%20of%20Engineering-2023--Present-5B21B6?style=for-the-badge&logo=university&logoColor=white)
+
 
 </div>
 
@@ -27,8 +26,9 @@
 <br/>
 
 <div align="center">
-
+<!-- 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://devbaliga.vercel.app)
+-->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-baliga)
 [![Email](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbaliga75@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devleo05)
@@ -189,7 +189,7 @@ Every animation is purposefully orchestrated: page-load sequences, scroll-trigge
 </details>
 
 ---
-
+<!-- 
 ## ◈ Experience
 
 <table>
@@ -273,7 +273,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 </table>
 
 ---
-
+<!-- 
 ## ◈ Achievements
 
 <div align="center">
@@ -287,6 +287,8 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 | 📋 **Dual Internship Completion** | Scholar Rank AI + VRNEX — consecutive verified engineering internships |
 
 </div>
+
+
 
 ---
 
@@ -326,6 +328,7 @@ Organized Prakalpa 2025, a flagship international-level technical event, contrib
 </div>
 
 ---
+-->
 
 ## ◈ GitHub Analytics
 
