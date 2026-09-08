@@ -147,8 +147,9 @@ A telemedicine platform built for accessibility across language barriers, with f
 <br/>
 </details>
 
----
 
+<!-- 
+---
 ## ◈ Experience
 
 <table>
@@ -172,7 +173,7 @@ Built and shipped UI for the Ashna AI platform, working across React and modern 
 
 <tr>
 <td width="120" align="center"><b>MAY 2024<br/>—<br/>SEPT 2024</b></td>
-<td>
+<td> 
 
 **Software Development Intern** · VRNEX
 
@@ -206,6 +207,7 @@ Worked on Saarthi, a multilingual platform combining chatbot and audiobook deliv
 </td>
 </tr>
 </table>
+-->
 
 ---
 
