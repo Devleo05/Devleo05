@@ -38,14 +38,14 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 STREAK_URL = "https://streak-stats.demolab.com/"
 USER_AGENT = "profile-assets-generator"
 
-# Visual palette (amber accent, matches the README).
+# Visual palette (F1 telemetry: carbon-black, graphite, restrained racing red).
 CALENDAR_THEMES = {
     "dark": {
-        "levels": ["#161b22", "#78350f", "#b45309", "#d97706", "#fbbf24"],
+        "levels": ["#161b22", "#450a0a", "#7f1d1d", "#b91c1c", "#e10600"],
         "text": "#8b949e",
     },
     "light": {
-        "levels": ["#ebedf0", "#fde68a", "#fbbf24", "#d97706", "#92400e"],
+        "levels": ["#ebedf0", "#fecaca", "#f87171", "#dc2626", "#991b1b"],
         "text": "#57606a",
     },
 }
@@ -53,23 +53,23 @@ CALENDAR_THEMES = {
 STREAK_THEMES = {
     "dark": {
         "background": "00000000",
-        "stroke": "30363D",
-        "ring": "D97706",
-        "fire": "D97706",
-        "currStreakNum": "E6EDF3",
+        "stroke": "262C36",
+        "ring": "E10600",
+        "fire": "E10600",
+        "currStreakNum": "F0F2F5",
         "sideNums": "E6EDF3",
-        "currStreakLabel": "D97706",
+        "currStreakLabel": "E10600",
         "sideLabels": "C9D1D9",
         "dates": "8B949E",
     },
     "light": {
         "background": "00000000",
         "stroke": "D0D7DE",
-        "ring": "B45309",
-        "fire": "B45309",
+        "ring": "C81E1E",
+        "fire": "C81E1E",
         "currStreakNum": "1F2328",
         "sideNums": "1F2328",
-        "currStreakLabel": "B45309",
+        "currStreakLabel": "C81E1E",
         "sideLabels": "1F2328",
         "dates": "656D76",
     },
@@ -179,9 +179,10 @@ def build_stars(user: str, token: str | None, out: Path) -> str:
     total, repos = fetch_total_stars(user, token)
     badge = {
         "schemaVersion": 1,
-        "label": "Stars",
+        "label": "STARS",
         "message": str(total),
-        "color": "B45309",
+        "color": "E10600",
+        "labelColor": "161B22",
         "cacheSeconds": 1800,
     }
     changed = write_if_changed(out / "stars.json", json.dumps(badge, indent=2) + "\n")
