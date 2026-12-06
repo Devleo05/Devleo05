@@ -1,0 +1,99 @@
+name: Profile assets
+
+# Regenerates the README's self-hosted assets and publishes them to the `output` branch:
+#   - stars.json                  total stars across public repositories (GitHub REST API)
+#   - contributions-*.svg         contribution calendar (GitHub GraphQL API)
+#   - streak-*.svg                current / longest streak (streak-stats.demolab.com)
+#   - github-snake*.svg           contribution snake (Platane/snk)
+#
+# Assets are served from raw.githubusercontent.com (Cache-Control: max-age=300), so the
+# README reflects each run within minutes instead of being pinned by a 24h image cache.
+
+on:
+  schedule:
+    # Every 6 hours, off the top of the hour to avoid scheduler congestion.
+    # 6h keeps the streak card current across the IST day boundary without excess runs.
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-assets.yml"
+      - "scripts/generate_profile_assets.py"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+env:
+  PROFILE_USER: ${{ github.repository_owner }}
+  STREAK_TIMEZONE: Asia/Kolkata
+  OUTPUT_BRANCH: output
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # push generated assets to the output branch only
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Prepare output worktree with previously published assets
+        run: |
+          if git ls-remote --exit-code --heads origin "$OUTPUT_BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "$OUTPUT_BRANCH"
+            git worktree add -B "$OUTPUT_BRANCH" dist FETCH_HEAD
+          else
+            echo "No $OUTPUT_BRANCH branch yet; it will be created."
+            git worktree add --orphan -b "$OUTPUT_BRANCH" dist
+          fi
+
+      - name: Generate stars, contribution calendar and streak
+        id: stats
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          python3 scripts/generate_profile_assets.py
+          --user "$PROFILE_USER"
+          --out dist
+          --timezone "$STREAK_TIMEZONE"
+
+      - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ env.PROFILE_USER }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#78350f&color_dots=#ebedf0,#fde68a,#fbbf24,#d97706,#92400e
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#fcd34d&color_dots=#161b22,#78350f,#b45309,#d97706,#fbbf24
+
+      - name: Publish changed assets
+        if: ${{ !cancelled() }}
+        working-directory: dist
+        run: |
+          rm -f -- *.tmp
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Assets unchanged; nothing to publish."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit --quiet -m "chore: update profile assets"
+          git push --quiet origin "HEAD:$OUTPUT_BRANCH"
+          git show --stat --oneline HEAD
+
+      - name: Report failed generators
+        if: ${{ steps.stats.outcome == 'failure' || steps.snake.outcome == 'failure' }}
+        run: |
+          echo "::error::Asset generation failed (stats: ${{ steps.stats.outcome }}, snake: ${{ steps.snake.outcome }}). Previously published assets were kept."
+          exit 1
