@@ -380,6 +380,7 @@
 <rect x="693" y="85" width="10" height="10" rx="2" fill="#e10600"/>
 <rect x="693" y="98" width="10" height="10" rx="2" fill="#e10600"/>
 <rect x="706" y="20" width="10" height="10" rx="2" fill="#450a0a"/>
+<rect x="706" y="33" width="10" height="10" rx="2" fill="#161b22"/>
 <text x="30" y="127" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10">379 contributions in the last year</text>
 <text x="648" y="127" text-anchor="end" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10">Less</text>
 <rect x="654" y="118" width="10" height="10" rx="2" fill="#161b22"/>
