@@ -3,8 +3,8 @@ name: Profile assets
 # Regenerates the README's self-hosted assets and publishes them to the `output` branch:
 #   - stars.json                  total stars across public repositories (GitHub REST API)
 #   - contributions-*.svg         contribution calendar (GitHub GraphQL API)
-#   - streak-*.svg                current / longest streak (streak-stats.demolab.com)
-#   - github-snake*.svg           contribution snake (Platane/snk)
+#   - streak-*.svg                current / longest streak & total (GitHub GraphQL API)
+#   - github-racecar*.svg         F1 race car animation eating commits (GitHub GraphQL API)
 #
 # Assets are served from raw.githubusercontent.com (Cache-Control: max-age=300), so the
 # README reflects each run within minutes instead of being pinned by a 24h image cache.
@@ -20,6 +20,7 @@ on:
     paths:
       - ".github/workflows/profile-assets.yml"
       - "scripts/generate_profile_assets.py"
+      - "assets/racecar.svg"
 
 permissions:
   contents: read
@@ -55,26 +56,17 @@ jobs:
             git worktree add --orphan -b "$OUTPUT_BRANCH" dist
           fi
 
-      - name: Generate stars, contribution calendar and streak
+      - name: Generate stars, contribution calendar, streak and race car graph
         id: stats
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: >
           python3 scripts/generate_profile_assets.py
           --user "$PROFILE_USER"
           --out dist
           --timezone "$STREAK_TIMEZONE"
-
-      - name: Generate contribution snake
-        id: snake
-        continue-on-error: true
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ env.PROFILE_USER }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#1f2328&color_dots=#ebedf0,#fecaca,#f87171,#dc2626,#991b1b
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#450a0a,#7f1d1d,#b91c1c,#e10600
 
       - name: Publish changed assets
         if: ${{ !cancelled() }}
@@ -93,7 +85,7 @@ jobs:
           git show --stat --oneline HEAD
 
       - name: Report failed generators
-        if: ${{ steps.stats.outcome == 'failure' || steps.snake.outcome == 'failure' }}
+        if: ${{ steps.stats.outcome == 'failure' }}
         run: |
-          echo "::error::Asset generation failed (stats: ${{ steps.stats.outcome }}, snake: ${{ steps.snake.outcome }}). Previously published assets were kept."
+          echo "::error::Asset generation failed (stats: ${{ steps.stats.outcome }}). Previously published assets were kept."
           exit 1

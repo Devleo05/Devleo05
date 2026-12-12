@@ -195,8 +195,8 @@ Worked on Saarthi, a multilingual platform combining chatbot and audiobook deliv
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-snake-dark.svg"/>
-    <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-racecar-dark.svg"/>
+    <img alt="F1 race car animation eating the contribution graph" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-racecar.svg"/>
   </picture>
 </p>
 
