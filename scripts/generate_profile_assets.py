@@ -939,15 +939,53 @@ def render_racecar_svg(calendar: dict[str, Any], theme: str) -> str:
         f'<rect class="lap-dot" x="0" y="{lap_y - 1.5}" width="28" height="3" rx="1.5" fill="#E10600"/>'
     )
 
+    # Month labels (top) and weekday labels (left), matching the contribution calendar.
+    text_style = f'fill="{t["label"]}" font-family="{FONT}" font-size="11"'
+    label_parts: list[str] = []
+    last_month, last_x = None, -100
+    for i, week in enumerate(weeks):
+        days = week["contributionDays"]
+        if not days:
+            continue
+        first = dt.date.fromisoformat(days[0]["date"])
+        if first.month != last_month:
+            lx = i * pitch
+            if lx - last_x >= 3 * pitch and i < len(weeks) - 2:
+                label_parts.append(f'<text x="{lx}" y="-11" {text_style}>{first.strftime("%b")}</text>')
+                last_x = lx
+            last_month = first.month
+
+    for row, day_label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        label_parts.append(f'<text x="-34" y="{row * pitch + cell - 2}" {text_style}>{day_label}</text>')
+
     car_sprite = load_racecar_group()
     total_contribs = int(calendar["totalContributions"])
-    aria = f"F1 race car animation eating {total_contribs:,} GitHub contributions"
+    summary = f"{total_contribs:,} contribution{'s' if total_contribs != 1 else ''} in the last year"
+    footer_y = lap_y + 22
+    label_parts.append(f'<text x="0" y="{footer_y}" {text_style}>{escape(summary)}</text>')
+
+    # Legend (right-aligned beneath lap indicator).
+    leg_cell, leg_step = 10, 13
+    leg_more_x = bar_w
+    leg_start_x = leg_more_x - 30 - 5 * leg_step
+    label_parts.append(
+        f'<text x="{leg_start_x - 6}" y="{footer_y}" text-anchor="end" {text_style}>Less</text>'
+    )
+    for lvl, color in enumerate(t["levels"]):
+        label_parts.append(
+            f'<rect x="{leg_start_x + lvl * leg_step}" y="{footer_y - leg_cell + 1}" '
+            f'width="{leg_cell}" height="{leg_cell}" rx="2" fill="{color}"/>'
+        )
+    label_parts.append(
+        f'<text x="{leg_more_x}" y="{footer_y}" text-anchor="end" {text_style}>More</text>'
+    )
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -32 880 192" width="880" height="192" '
-        f'role="img" aria-label="{escape(aria)}">\n'
-        f"<title>{escape(aria)}</title>\n"
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -30 908 214" width="908" height="214" '
+        f'role="img" aria-label="{escape(summary)}">\n'
+        f"<title>{escape(summary)}</title>\n"
         f"<style>{''.join(css_parts)}</style>\n"
+        f'<g class="labels">\n' + "\n".join(label_parts) + "\n</g>\n"
         f'<g class="grid">\n' + "\n".join(rect_parts) + "\n</g>\n"
         f'<g class="car">{car_sprite}</g>\n'
         f"{progress_group}\n"

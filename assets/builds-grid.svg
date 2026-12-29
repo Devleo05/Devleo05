@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="Selected Builds Grid Classification: P1 Finspire, P2 clairo, P3 Telemedicine (Nabha Model), P4 coldstart.ai, P5 DwellOps">
+  <title>Selected Builds — F1 Grid Classification (P1–P5)</title>
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="100%" stop-color="#11161D"/>
+    </linearGradient>
+    <pattern id="ggrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#181E26" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="gRedFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E10600"/>
+      <stop offset="100%" stop-color="#E10600" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes liveDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes sweepBar {
+      0% { stroke-dashoffset: 1000; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .live-dot {
+      animation: liveDot 1.9s ease-in-out infinite;
+    }
+    .grid-sweep {
+      animation: sweepBar 6s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot, .grid-sweep { animation: none; }
+    }
+  </style>
+
+  <!-- Foundation -->
+  <rect x="0.5" y="0.5" width="839" height="183" rx="9" fill="url(#gbg)" stroke="#232A34" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="182" rx="8.5" fill="url(#ggrid)" opacity="0.55"/>
+  <rect x="20" y="0.5" width="120" height="2.5" fill="url(#gRedFade)"/>
+
+  <!-- Header bar -->
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="1.2">
+    <rect x="20" y="13" width="3" height="11" rx="1" fill="#E10600"/>
+    <text x="30" y="21.5" fill="#8B949E">GRID CLASSIFICATION // <tspan fill="#E6EDF3" font-weight="600">SELECTED BUILDS</tspan></text>
+    <text x="820" y="21.5" text-anchor="end" fill="#6E7681">POS · BUILD · DOMAIN · STACK · STATUS</text>
+  </g>
+  <line x1="20" y1="32" x2="820" y2="32" stroke="#1E252E" stroke-width="1"/>
+  <path class="grid-sweep" pathLength="1000" d="M 20 32 L 820 32" fill="none" stroke="#E10600" stroke-width="1.2" stroke-dasharray="90 910" opacity="0.7"/>
+
+  <!-- Timing Tower Rows -->
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">
+    <!-- P1: Finspire -->
+    <g transform="translate(20, 41)">
+      <rect x="0" y="0" width="800" height="24" rx="4" fill="#12171F" stroke="#222933" stroke-width="0.8"/>
+      <rect x="0.5" y="4" width="2.5" height="16" rx="1" fill="#E10600"/>
+      <rect x="10" y="4.5" width="24" height="15" rx="3" fill="#E10600"/>
+      <text x="22" y="15" text-anchor="middle" fill="#F0F2F5" font-size="9.5" font-weight="700">P1</text>
+      <text x="46" y="15.5" fill="#F0F2F5" font-size="11" font-weight="700">FINSPIRE</text>
+      <text x="200" y="15" fill="#8B949E" font-size="9.5">FINTECH · FORECASTING &amp; DECISION ENGINE</text>
+      <text x="530" y="15" fill="#C9D1D9" font-size="9">REACT · EXPRESS · FASTAPI</text>
+      <rect x="742" y="5" width="48" height="14" rx="3" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+      <text x="766" y="14.5" text-anchor="middle" fill="#8B949E" font-size="8.5" font-weight="600">REPO</text>
+    </g>
+
+    <!-- P2: clairo -->
+    <g transform="translate(20, 69)">
+      <rect x="0" y="0" width="800" height="24" rx="4" fill="#12171F" stroke="#222933" stroke-width="0.8"/>
+      <rect x="0.5" y="4" width="2.5" height="16" rx="1" fill="#E10600"/>
+      <rect x="10" y="4.5" width="24" height="15" rx="3" fill="#232A34"/>
+      <text x="22" y="15" text-anchor="middle" fill="#F0F2F5" font-size="9.5" font-weight="700">P2</text>
+      <text x="46" y="15.5" fill="#F0F2F5" font-size="11" font-weight="700">CLAIRO</text>
+      <text x="200" y="15" fill="#8B949E" font-size="9.5">AGENTIC AI · HEALTHCARE INSURANCE COB</text>
+      <text x="530" y="15" fill="#C9D1D9" font-size="9">NEXT.JS · FASTAPI · OCR</text>
+      <rect x="742" y="5" width="48" height="14" rx="3" fill="#2A0F12" stroke="#E10600" stroke-width="0.8"/>
+      <circle class="live-dot" cx="752" cy="12" r="2.2" fill="#E10600"/>
+      <text x="772" y="14.5" text-anchor="middle" fill="#F0F2F5" font-size="8.5" font-weight="600">LIVE</text>
+    </g>
+
+    <!-- P3: Telemedicine (Nabha Model) -->
+    <g transform="translate(20, 97)">
+      <rect x="0" y="0" width="800" height="24" rx="4" fill="#12171F" stroke="#222933" stroke-width="0.8"/>
+      <rect x="0.5" y="4" width="2.5" height="16" rx="1" fill="#E10600"/>
+      <rect x="10" y="4.5" width="24" height="15" rx="3" fill="#232A34"/>
+      <text x="22" y="15" text-anchor="middle" fill="#F0F2F5" font-size="9.5" font-weight="700">P3</text>
+      <text x="46" y="15.5" fill="#F0F2F5" font-size="11" font-weight="700">TELEMEDICINE</text>
+      <text x="200" y="15" fill="#8B949E" font-size="9.5">NABHA MODEL · MULTILINGUAL ML TRIAGE</text>
+      <text x="530" y="15" fill="#C9D1D9" font-size="9">NEXT.JS · XGBOOST · API</text>
+      <rect x="742" y="5" width="48" height="14" rx="3" fill="#2A0F12" stroke="#E10600" stroke-width="0.8"/>
+      <circle class="live-dot" cx="752" cy="12" r="2.2" fill="#E10600"/>
+      <text x="772" y="14.5" text-anchor="middle" fill="#F0F2F5" font-size="8.5" font-weight="600">LIVE</text>
+    </g>
+
+    <!-- P4: coldstart.ai -->
+    <g transform="translate(20, 125)">
+      <rect x="0" y="0" width="800" height="24" rx="4" fill="#12171F" stroke="#222933" stroke-width="0.8"/>
+      <rect x="0.5" y="4" width="2.5" height="16" rx="1" fill="#6E7681"/>
+      <rect x="10" y="4.5" width="24" height="15" rx="3" fill="#232A34"/>
+      <text x="22" y="15" text-anchor="middle" fill="#C9D1D9" font-size="9.5" font-weight="700">P4</text>
+      <text x="46" y="15.5" fill="#F0F2F5" font-size="11" font-weight="700">COLDSTART.AI</text>
+      <text x="200" y="15" fill="#8B949E" font-size="9.5">MULTI-AGENT · CAREER DNA &amp; MATCHING</text>
+      <text x="530" y="15" fill="#C9D1D9" font-size="9">MERN · GEMMA 3 · GITHUB</text>
+      <rect x="742" y="5" width="48" height="14" rx="3" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+      <text x="766" y="14.5" text-anchor="middle" fill="#8B949E" font-size="8.5" font-weight="600">REPO</text>
+    </g>
+
+    <!-- P5: DwellOps -->
+    <g transform="translate(20, 153)">
+      <rect x="0" y="0" width="800" height="24" rx="4" fill="#12171F" stroke="#222933" stroke-width="0.8"/>
+      <rect x="0.5" y="4" width="2.5" height="16" rx="1" fill="#6E7681"/>
+      <rect x="10" y="4.5" width="24" height="15" rx="3" fill="#232A34"/>
+      <text x="22" y="15" text-anchor="middle" fill="#C9D1D9" font-size="9.5" font-weight="700">P5</text>
+      <text x="46" y="15.5" fill="#F0F2F5" font-size="11" font-weight="700">DWELLOPS</text>
+      <text x="200" y="15" fill="#8B949E" font-size="9.5">RESIDENTIAL OPS · ATOMIC WORKFLOWS</text>
+      <text x="530" y="15" fill="#C9D1D9" font-size="9">MERN · JWT · JEST</text>
+      <rect x="742" y="5" width="48" height="14" rx="3" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+      <text x="766" y="14.5" text-anchor="middle" fill="#8B949E" font-size="8.5" font-weight="600">REPO</text>
+    </g>
+  </g>
+</svg>

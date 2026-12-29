@@ -22,7 +22,7 @@
 
 I'm an IT undergrad who ended up spending most of my free time building full-stack products instead of just studying for them. My stack of choice is React/Next.js on the front, Node/Express and FastAPI on the back, with MongoDB or Postgres depending on the project.
 
-Lately I've been drawn to problems where the interesting part is the logic, not just the UI — forecasting income volatility for gig workers, matching candidates to startups using their actual GitHub activity, or getting a symptom-checker to work across three languages. I like projects that force me to think about the backend architecture as much as the frontend polish.
+Lately I've been drawn to problems where the interesting part is the logic, not just the UI — forecasting income volatility for gig workers, coordinating dual-plan health insurance benefits with agentic OCR pipelines, getting native-language symptom triage to work across three scripts, or enforcing atomic workflows in operational tools. I like projects that force me to think about backend architecture and reliability as much as frontend polish.
 
 Two internships (Scholar Rank AI, VRNEX) taught me what "production-ready" actually means beyond a working demo — code reviews, real bug counts, and stuff that has to survive contact with real users.
 
@@ -40,8 +40,8 @@ Two internships (Scholar Rank AI, VRNEX) taught me what "production-ready" actua
 
 | Layer | Stack |
 |:---|:---|
-| **Languages** | [![Languages](https://skillicons.dev/icons?i=js,py,html,css&theme=dark)](https://skillicons.dev) |
-| **Frontend** | [![Frontend](https://skillicons.dev/icons?i=react,nextjs&theme=dark)](https://skillicons.dev) |
+| **Languages** | [![Languages](https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark)](https://skillicons.dev) |
+| **Frontend** | [![Frontend](https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark)](https://skillicons.dev) |
 | **Backend & Data** | [![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgresql&theme=dark)](https://skillicons.dev) |
 | **Tooling & Ops** | [![DevOps](https://skillicons.dev/icons?i=git,github,docker,azure,jenkins&theme=dark)](https://skillicons.dev) |
 
@@ -53,9 +53,10 @@ Two internships (Scholar Rank AI, VRNEX) taught me what "production-ready" actua
 
 Not claiming deep ML research chops here — this is the applied, "make the product smarter" kind of AI work:
 
-- **Multilingual symptom triage (Telemedicine):** entropy-driven questioning across Hindi, Punjabi, and English, hitting 93.3% Top-3 accuracy across 15 clinical test cases.
-- **Candidate–startup matching (coldstart.ai):** GitHub-derived competency scoring run through NVIDIA Gemma, normalized 0–10 against skill overlap, stack fit, industry, and location.
-- **Forecasting (FinPilot):** 15-day income forecasting using trend + weekday seasonality + Coefficient of Variation, evaluated with MAE/RMSE — more statistical modeling than deep learning, but it's the backbone of the product's "intelligence."
+- **Financial forecasting & decision support (Finspire):** 15-day trend + weekday-seasonality forecasting and CV volatility classification (lifting macro-F1 from 0.32 to 0.60), paired with a fail-closed investment-readiness engine verified across 1,914 cases (cutting simulated forced liquidation from 3.4% to 1.1%).
+- **Agentic benefits coordination (clairo):** bounded Python orchestrator with typed insurer tools, PyMuPDF/Tesseract OCR, deterministic integer-paise COB math, idempotent claim ledger, and human-in-the-loop checkpoints (91 cross-OS automated checks).
+- **Multilingual symptom triage (Telemedicine — Nabha Model):** native English, Hindi, and Punjabi XGBoost/HistGradientBoosting pipelines with Shannon-entropy questioning, hitting 93.3% Top-3 accuracy across 15 clinical cases (accepted at ICTEAH 2026, slated for Taylor & Francis 2027).
+- **Candidate–startup matching (coldstart.ai):** multi-agent Career DNA, GitHub competency analysis, opportunity scoring, and personalized outreach powered by Google Gemma 3 27B via the NVIDIA API.
 
 <img src="./assets/divider-telemetry.svg" alt="" width="100%"/>
 
@@ -63,50 +64,84 @@ Not claiming deep ML research chops here — this is the applied, "make the prod
 
 ## Featured Projects
 
+<p align="center">
+  <img src="./assets/builds-grid.svg" alt="Selected Builds Grid Classification: P1 Finspire, P2 clairo, P3 Telemedicine (Nabha Model), P4 coldstart.ai, P5 DwellOps" width="100%"/>
+</p>
+
 <details>
-<summary><b>01 · FinPilot — Financial Intelligence for Gig Workers</b></summary>
+<summary><b>01 · Finspire — Adaptive Financial Intelligence for Gig Workers</b></summary>
 <br/>
 
-A full-stack platform helping gig workers make sense of irregular income and make safer investment calls, built across React, Express, FastAPI, and MongoDB, trained on 180 days of transaction data.
+A full-stack financial decision-support platform helping gig workers navigate irregular daily earnings with short-term forecasting, volatility classification, financial-health scoring, and a conservative investment-readiness gate.
 
 | Parameter | Specification |
 |:---|:---|
-| **Stack** | React, Node.js, Python (FastAPI), MongoDB |
-| **Core feature** | Adaptive 15-day income forecasting + volatility intelligence (MAE/RMSE evaluated) |
-| **Decision engine** | 3 backend services synthesizing 5 weighted health factors — income risk, liquidity, debt — into investment eligibility, with dual fallbacks |
-| **Repository** | [View on GitHub](https://github.com/Devleo05) |
-
-The forecasting piece was the fun part — combining trend, weekday seasonality, and CV analysis to actually predict something useful for someone whose income doesn't look like a regular paycheck.
+| **Stack** | React 19 (Vite), Node.js, Express 5, Python (FastAPI), MongoDB, Groq API (optional) |
+| **Analytics** | 15-day trend + weekday-seasonality income forecasting (MAE/RMSE evaluated) and CV volatility classification lifting macro-F1 from 0.32 to 0.60 |
+| **Decision engine** | Safety-first, fail-closed engine synthesizing 5 weighted health factors into investment eligibility — verified across 1,914 cases, cutting simulated forced liquidation from 3.4% to 1.1%, with validated LLM explanations and deterministic fallback |
+| **Repository** | [Ha3ar6ous/adaptivefinance-LYProject](https://github.com/Ha3ar6ous/adaptivefinance-LYProject) |
 
 </details>
 
 <details>
-<summary><b>02 · coldstart.ai — Career Intelligence Platform</b></summary>
+<summary><b>02 · clairo — Agentic Healthcare Insurance Coordination</b></summary>
 <br/>
 
-An AI-powered platform that connects a candidate's "Career DNA" with startups via multi-agent automation — built for a hackathon, designed to actually work end-to-end.
+An agentic AI-powered healthcare insurance coordination system (DuCO-Agent) that processes multimodal medical documents and scanned bills for dual-plan households, reconciles payer responsibilities, estimates out-of-pocket costs, and generates insurer-specific preauthorization drafts and spoken patient briefings.
 
 | Parameter | Specification |
 |:---|:---|
-| **Stack** | React, Node.js, MongoDB, GitHub API |
-| **Data model** | 7-collection MongoDB schema merging candidate DNA with GitHub-derived competency insights |
-| **Matching engine** | Express-orchestrated agent services + NVIDIA Gemma, scoring opportunities 0–10 across skill overlap, stack, industry, location, and experience |
-| **Repository** | [View on GitHub](https://github.com/Devleo05) |
+| **Stack** | Next.js, React, TypeScript, Python (FastAPI), PyMuPDF, Tesseract OCR, ReportLab |
+| **Orchestration & OCR** | Bounded multi-step orchestrator with evidence-backed OCR extraction, human-in-the-loop review checkpoints, and opt-in LLM reasoning isolated from financial math |
+| **Finance & outputs** | Integer-paise Coordination of Benefits (COB) engine with idempotent claim ledger, proportional SVG Sankey cost flows, compliant preauthorization drafts, and offline spoken briefings (91 cross-OS automated checks) |
+| **Live Demo** | [clairo-seven.vercel.app](https://clairo-seven.vercel.app/) |
+| **Repository** | [Devleo05/clairo](https://github.com/Devleo05/clairo) |
 
 </details>
 
 <details>
-<summary><b>03 · Telemedicine — Multilingual Rural Health Platform</b></summary>
+<summary><b>03 · Telemedicine (Nabha Model) — Multilingual Rural Health & Clinical Decision Support</b></summary>
 <br/>
 
-A telemedicine platform built for accessibility across language barriers, with four role-based workflows and native-language ML triaging baked into the patient flow.
+A rural telemedicine platform integrating four role-based workflows with native-language ML disease prediction across English, Hindi, and Punjabi and an interactive Shannon-entropy symptom elicitation engine.
 
 | Parameter | Specification |
 |:---|:---|
-| **Stack** | React, Next.js, JavaScript, REST APIs, MongoDB |
-| **ML triage** | Native Hindi/Punjabi/English pipelines, automated language routing, 93.3% Top-3 accuracy across 15 clinical cases |
-| **Backend** | JWT role authorization, MongoDB persistence, JSON fallback architecture, ~180ms p95 latency |
-| **Repository** | [View on GitHub](https://github.com/Devleo05) |
+| **Stack** | React, Next.js, JavaScript, Python (FastAPI), XGBoost, scikit-learn, MongoDB, Docker |
+| **ML pipelines** | Native models for English (220 diseases), Hindi (29), and Punjabi (27) with automated script/language routing (`langdetect`) — 80.0% Top-1 and 93.3% Top-3 accuracy across 15 clinical cases (accepted at ICTEAH 2026) |
+| **Platform & backend** | Accessible React workflows across 3 languages, JWT role authorization, MongoDB persistence, and JSON fallback architecture delivering ~180ms p95 latency |
+| **Live Demo** | [sihmain-frontend.onrender.com](https://sihmain-frontend.onrender.com/) |
+| **Repository** | [killerx1411/NABHAMODEL](https://github.com/killerx1411/NABHAMODEL) |
+
+</details>
+
+<details>
+<summary><b>04 · coldstart.ai — Multi-Agent Career Intelligence Platform</b></summary>
+<br/>
+
+A MERN-stack multi-agent platform built during KJSCE Codecell HackX '26 that builds a candidate's Career DNA, analyzes GitHub repositories for technical competency, scores startup/job fit, and drafts tailored outreach.
+
+| Parameter | Specification |
+|:---|:---|
+| **Stack** | React (Vite), Node.js, Express, MongoDB (Mongoose), GitHub API, NVIDIA API (Google Gemma 3 27B IT) |
+| **Multi-agent layer** | Specialized backend agent services (`Career DNA`, `GitHub Analysis`, `Opportunity Scoring`, `Outreach & Pitch`) with schema-enforced JSON outputs and exponential-backoff retries |
+| **Workflow** | Merges onboarding context with GitHub architectural signals to evaluate startup alignment and generate personalized pitches, inbound messages, and LinkedIn posts |
+| **Repository** | [ritzardous/hackx-main](https://github.com/ritzardous/hackx-main) |
+
+</details>
+
+<details>
+<summary><b>05 · DwellOps — Residential Maintenance Request Tracker</b></summary>
+<br/>
+
+A MERN maintenance request tracker for residential buildings where tenants submit and track repair tickets with live duplicate alerts while managers triage, assign, enforce status workflows, and monitor turnaround metrics.
+
+| Parameter | Specification |
+|:---|:---|
+| **Stack** | React 19 (Vite), Node.js, Express 4, MongoDB (Mongoose), JWT, Jest, Supertest |
+| **Core guarantees** | Role-based tenant isolation, atomic non-skipping status transitions (`findOneAndUpdate` race guards), and MongoDB `$text`-indexed duplicate detection across open tickets |
+| **Dashboard & testing** | Aggregation pipeline for status counts, oldest unresolved tickets, and avg Open-to-Resolved hours; 8 test suites / 48 tests passing (~92.6% line coverage) |
+| **Repository** | [Devleo05/DwellOps](https://github.com/Devleo05/DwellOps) |
 
 </details>
 
@@ -182,21 +217,14 @@ Worked on Saarthi, a multilingual platform combining chatbot and audiobook deliv
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devleo05/Devleo05/output/streak-dark.svg"/>
-    <img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/streak-light.svg"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devleo05/Devleo05/output/contributions-dark.svg"/>
-    <img alt="Contribution calendar for the last year" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/contributions-light.svg"/>
+    <img alt="GitHub contribution streak" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/streak-light.svg"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-racecar-dark.svg"/>
-    <img alt="F1 race car animation eating the contribution graph" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-racecar.svg"/>
+    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/Devleo05/Devleo05/output/github-racecar.svg"/>
   </picture>
 </p>
 
@@ -214,9 +242,9 @@ current_focus:
     - "Testing discipline — Vitest and StrykerJS mutation testing"
 
   building:
-    - "Iterating on FinPilot's forecasting accuracy and the decision engine"
-    - "Refining coldstart.ai's matching logic and agent orchestration"
-    - "Small full-stack tools with React, Node, and FastAPI"
+    - "Iterating on Finspire's forecasting benchmarks and conservative readiness engine"
+    - "Refining clairo's agentic OCR, COB reconciliation, and patient briefing workflows"
+    - "Full-stack products with React, Next.js, Node/Express, and FastAPI"
 
   open_to:
     - "Full Stack Engineering roles (SDE-1 / Intern)"
