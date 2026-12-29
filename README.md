@@ -65,7 +65,7 @@ Not claiming deep ML research chops here — this is the applied, "make the prod
 ## Featured Projects
 
 <p align="center">
-  <img src="./assets/builds-grid.svg" alt="Selected Builds Grid Classification: P1 Finspire, P2 clairo, P3 Telemedicine (Nabha Model), P4 coldstart.ai, P5 DwellOps" width="100%"/>
+  <img src="./assets/builds-grid.svg" alt="Selected Builds Grid Classification: P1 Finspire, P2 clairo, P3 Telemedicine (Nabha Model), P4 coldstart.ai, P5 DwellOps, P6 rskd" width="100%"/>
 </p>
 
 <details>
@@ -142,6 +142,22 @@ A MERN maintenance request tracker for residential buildings where tenants submi
 | **Core guarantees** | Role-based tenant isolation, atomic non-skipping status transitions (`findOneAndUpdate` race guards), and MongoDB `$text`-indexed duplicate detection across open tickets |
 | **Dashboard & testing** | Aggregation pipeline for status counts, oldest unresolved tickets, and avg Open-to-Resolved hours; 8 test suites / 48 tests passing (~92.6% line coverage) |
 | **Repository** | [Devleo05/DwellOps](https://github.com/Devleo05/DwellOps) |
+
+</details>
+
+<details>
+<summary><b>06 · rskd — Cybersecurity Risk Intelligence & KPI Platform</b></summary>
+<br/>
+
+A zero-backend, file-based cybersecurity risk register, 5×5 risk quantification engine, and interactive GRC KPI platform transforming CSV security records into an offline-ready static reporting and learning suite.
+
+| Parameter | Specification |
+|:---|:---|
+| **Stack** | Python, pandas, Chart.js, Static HTML/CSS, pytest, GitHub Actions, GitHub Pages |
+| **Risk & KPI engine** | 60-risk ISO/IEC 27001:2022 register, 5×5 residual heatmap, and 3-month rolling KPIs (SLA compliance, High-severity MTTR, phishing click rate, median patch latency) |
+| **Platform & QA** | 4-page static site (Home, Executive KPI Dashboard, Knowledge Center + 5×5 Calculator, Interactive Security Playground) verified by 22 pytest tests in CI |
+| **Live Demo** | [devleo05.github.io/rskd](https://devleo05.github.io/rskd/) |
+| **Repository** | [Devleo05/rskd](https://github.com/Devleo05/rskd) |
 
 </details>
 
